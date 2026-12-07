@@ -1,4 +1,4 @@
-# 🧥 [SHAREDRESS](https://sharedress.co.kr/)
+# 🧥 [SHAREDRESS 시연 영상](https://drive.google.com/file/d/1Xmzy7bONmVE_sfPUOx_hhyxQwNhJNekU/view?usp=sharing)
 <img width="181" height="344" alt="Image" src="https://github.com/user-attachments/assets/bf722161-7234-46cb-942f-8eaae251d07d" /> <img width="181" height="344" alt="Image" src="https://github.com/user-attachments/assets/6fab5c48-14d1-4494-add2-6060fa3f166b" /> <img width="181" height="344" alt="Image" src="https://github.com/user-attachments/assets/ea3a4d77-9fd0-4991-9d3e-845739836a99" />
 
 
@@ -119,7 +119,14 @@ src/
 ---
 
 ## 시스템 아키텍처
-<img width="1170" height="511" alt="Image" src="https://github.com/user-attachments/assets/3ef949ec-d227-4209-bd74-c0584ed8adb6" />
+
+### 서비스 구성도
+
+![서비스 아키텍처](docs/images/service-architecture.png)
+
+### CI/CD 배포 흐름도
+
+![CI/CD 배포 아키텍처](docs/images/cicd-architecture.png)
 
 ---
 
@@ -132,7 +139,7 @@ src/
 
 | 이준호 | 김지윤 | 이시우 |
 |--------|--------|--------|
-| <img src="https://avatars.githubusercontent.com/u/39540595?v=4" width="120"/> | <img src="https://avatars.githubusercontent.com/u/80970422?v=4" width="120"/> | <img src="[https://avatars.githubusercontent.com/u/00000003](https://avatars.githubusercontent.com/u/194054627?v=4)" width="120"/> |
-| [@leejh7](https://github/leejh7) | [@ziy00n](https://github.com/ziy00n) | [@LEE-SIU](https://github.com/LEE-SIU) |
+| <img src="https://avatars.githubusercontent.com/u/39540595?v=4" width="120"/> | <img src="https://avatars.githubusercontent.com/u/80970422?v=4" width="120"/> | <img src="https://avatars.githubusercontent.com/u/194054627?v=4" width="120"/> |
+| [@leejh14](https://github.com/leejh14) | [@ziy00n](https://github.com/ziy00n) | [@LEE-SIU](https://github.com/LEE-SIU) |
 | BE | BE | AI |
 
